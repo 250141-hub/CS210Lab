@@ -4,8 +4,8 @@ Scanner scanner=new Scanner(System.in);
 //Problem1
 void main(){
     double cappuccino = scanner.nextDouble();
-    double muffins = scanner.nextDouble();
-    double subtotal = (cappuccino*4.50+muffins*3.00);
+    double muffin = scanner.nextDouble();
+    double subtotal = (cappuccino*4.50+muffin*3.00);
     double total = subtotal+(subtotal/100)*8+5.00;
     System.out.println(total);
 }
