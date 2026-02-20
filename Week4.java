@@ -54,26 +54,26 @@ class LibraryBook {
     }
 }
 
-public class Week4 {
-
-    public static void main(String[] args) {
-
-        LibraryBook book1 = new LibraryBook("Kecha va Kunduz","Abdulla Qodiriy", 615);
-        LibraryBook book2 = new LibraryBook(" "," ", -500);
-
-
-        System.out.println("Title: " + book1.getBookTitle());
-        System.out.println("Author: " + book1.getAuthor());
-        System.out.println("Number of pages: " + book1.getPages());
-        System.out.println("The book is thick: " + book1.isThick());
-
-        System.out.println();
-        System.out.println("Title: " + book2.getBookTitle());
-        System.out.println("Author: " + book2.getAuthor());
-        System.out.println("Number of pages: " + book2.getPages());
-        System.out.println("The book is thick: " + book2.isThick());
-    }
-}
+//public class Week4 {
+//
+//    public static void main(String[] args) {
+//
+//        LibraryBook book1 = new LibraryBook("Kecha va Kunduz","Abdulla Qodiriy", 615);
+//        LibraryBook book2 = new LibraryBook(" "," ", -500);
+//
+//
+//        System.out.println("Title: " + book1.getBookTitle());
+//        System.out.println("Author: " + book1.getAuthor());
+//        System.out.println("Number of pages: " + book1.getPages());
+//        System.out.println("The book is thick: " + book1.isThick());
+//
+//        System.out.println();
+//        System.out.println("Title: " + book2.getBookTitle());
+//        System.out.println("Author: " + book2.getAuthor());
+//        System.out.println("Number of pages: " + book2.getPages());
+//        System.out.println("The book is thick: " + book2.isThick());
+//    }
+//}
 
 
 //Problem2
