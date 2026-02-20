@@ -1,14 +1,14 @@
-import java.util.Scanner;
-Scanner scanner=new Scanner(System.in);
+//import java.util.Scanner;
+//Scanner scanner=new Scanner(System.in);
 
 //Problem1
-void main(){
-    double cappuccino = scanner.nextDouble();
-    double muffin = scanner.nextDouble();
-    double subtotal = (cappuccino*4.50+muffin*3.00);
-    double total = subtotal+(subtotal/100)*8+5.00;
-    System.out.println(total);
-}
+//void main(){
+//    double cappuccino = scanner.nextDouble();
+//    double muffin = scanner.nextDouble();
+//    double subtotal = (cappuccino*4.50+muffin*3.00);
+//    double total = subtotal+(subtotal/100)*8+5.00;
+//    System.out.println(total);
+//}
 
 //Problem2
 //void main(){
